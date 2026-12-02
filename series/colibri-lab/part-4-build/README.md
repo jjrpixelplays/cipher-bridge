@@ -2,7 +2,7 @@
 
 > Turn a slow, smart local model into useful tools: an overnight code-review queue, reliable JSON extraction, and connected agents
 
-▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)  
+▶️ **Watch the video:** [YouTube](https://youtu.be/M306Vlc5GAE) · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)  
 🟢 **New to COLIBRI? Start here:** [COLIBRI Explained: Run a 744B AI Model on a 25 GB Laptop](https://www.youtube.com/watch?v=eLDW-PyDklQ)
 
 **Pillar:** COLIBRI Lab series  

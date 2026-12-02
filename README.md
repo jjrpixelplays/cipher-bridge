@@ -19,14 +19,14 @@ cd cipher-bridge/cybersecurity/wp-rocket-cve-2026-125812
 
 ### COLIBRI Lab series
 
-🟢 Start with [COLIBRI Explained: Run a 744B AI Model on a 25 GB Laptop](https://www.youtube.com/watch?v=eLDW-PyDklQ), then follow Parts 1–4.
+🟢 Start with [COLIBRI Explained: Run a 744B AI Model on a 25 GB Laptop](https://www.youtube.com/watch?v=eLDW-PyDklQ), then follow Parts 1–4 ([playlist](https://www.youtube.com/playlist?list=PLaBb2qzfoRCU)).
 
 | Video | Code | YouTube |
 |---|---|---|
-| [Install COLIBRI and Run Your First Model](./series/colibri-lab/part-1-install) | `preflight.py`, `disk_speed.py`, `install.sh`, `first_run.sh` | _soon_ |
-| [Under the Hood: How COLIBRI Runs Giant Models](./series/colibri-lab/part-2-under-the-hood) | `cache_sim.py`, `tune.sh` | _soon_ |
-| [COLIBRI as Your Private, Secure AI API](./series/colibri-lab/part-3-private-api) | `serve.sh`, `client.py`, `colibri.service`, `Caddyfile` | _soon_ |
-| [Build With COLIBRI: An Offline AI Worker](./series/colibri-lab/part-4-build) | `worker.py`, `extract.py` | _soon_ |
+| [Install COLIBRI and Run Your First Model](./series/colibri-lab/part-1-install) | `preflight.py`, `disk_speed.py`, `install.sh`, `first_run.sh` | [▶️ Watch](https://youtu.be/Ee1mEjymj2E) |
+| [Under the Hood: How COLIBRI Runs Giant Models](./series/colibri-lab/part-2-under-the-hood) | `cache_sim.py`, `tune.sh` | [▶️ Watch](https://youtu.be/TeeBUED3qYg) |
+| [COLIBRI as Your Private, Secure AI API](./series/colibri-lab/part-3-private-api) | `serve.sh`, `client.py`, `colibri.service`, `Caddyfile` | [▶️ Watch](https://youtu.be/JlkRC0WFgFM) |
+| [Build With COLIBRI: An Offline AI Worker](./series/colibri-lab/part-4-build) | `worker.py`, `extract.py` | [▶️ Watch](https://youtu.be/M306Vlc5GAE) |
 
 ### Modern Attack Paths 2026 series
 
