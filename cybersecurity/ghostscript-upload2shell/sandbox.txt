@@ -1,0 +1,16 @@
+# Render every upload in a throwaway, locked-down container:
+#   no network (no reverse shell, no exfil), read-only root,
+#   no capabilities, unprivileged user, tight resource limits.
+docker run --rm \
+  --network none \
+  --read-only --tmpfs /tmp:size=64m \
+  --cap-drop ALL --security-opt no-new-privileges \
+  --user 65534:65534 \
+  --memory 512m --pids-limit 64 --cpus 1 \
+  -v "$PWD/in:/in:ro" -v "$PWD/out:/out" \
+  registry.example.com/thumbnailer@sha256:<digest> \
+  /in/upload.png /out/thumb.png
+
+# Same idea in Kubernetes: a separate converter pod with
+#   runAsNonRoot, readOnlyRootFilesystem, drop: ["ALL"],
+#   seccompProfile: RuntimeDefault, and a deny-all egress NetworkPolicy.

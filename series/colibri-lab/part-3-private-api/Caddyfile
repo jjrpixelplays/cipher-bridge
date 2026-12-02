@@ -1,0 +1,15 @@
+# Caddyfile - HTTPS front door for COLIBRI, LAN and Tailscale only
+# Also start coli serve with: --allowed-host ai.home.example.com
+ai.home.example.com {
+    @outsiders not remote_ip 192.168.1.0/24 100.64.0.0/10
+    respond @outsiders 403            # everyone else is refused
+    request_body {
+        max_size 4MB                  # COLIBRI's own body limit
+    }
+    reverse_proxy 127.0.0.1:8000 {
+        flush_interval -1             # stream tokens immediately
+    }
+    log {
+        output file /var/log/caddy/colibri.log
+    }
+}

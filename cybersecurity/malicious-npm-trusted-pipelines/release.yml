@@ -1,0 +1,17 @@
+# .github/workflows/release.yml - a second person approves each publish
+on: { push: { tags: ["v*"] } }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: npm-release     # required reviewers in repo settings
+    permissions:
+      contents: read
+      id-token: write            # npm trusted publishing (OIDC)
+    steps:
+    - uses: actions/checkout@<full-commit-sha>
+    - uses: actions/setup-node@<full-commit-sha>
+      with:
+        node-version: 24
+        registry-url: "https://registry.npmjs.org"
+    - run: npm ci && npm test
+    - run: npm publish --access public

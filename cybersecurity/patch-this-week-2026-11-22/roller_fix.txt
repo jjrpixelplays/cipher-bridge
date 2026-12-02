@@ -1,0 +1,16 @@
+<!-- WEB-INF/web.xml - CVE-2026-129448 stopgap until you run 6.1.7 -->
+<servlet>
+  <servlet-name>XmlRpcServlet</servlet-name>
+  <!-- keep your existing servlet-class line -->
+  <init-param>
+    <param-name>enabledForExtensions</param-name>
+    <param-value>false</param-value>  <!-- was true: ex:serializable -->
+  </init-param>
+</servlet>
+<!-- Restart Roller. The admin UI XML-RPC toggle does NOT protect you. -->
+
+# Or block the endpoint at the reverse proxy (nginx)
+location ~* /roller-services/xmlrpc { return 403; }
+
+# Then check access logs for earlier POSTs to that path
+grep -E 'POST [^ ]*/roller-services/xmlrpc' /var/log/nginx/access.log*

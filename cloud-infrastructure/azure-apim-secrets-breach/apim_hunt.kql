@@ -1,0 +1,17 @@
+// Who read APIM secrets or changed config? (adapted: Anders Kristiansen)
+AzureActivity
+| where TimeGenerated > ago(30d)
+| where ResourceProviderValue =~ "MICROSOFT.APIMANAGEMENT"
+| extend Op = tolower(OperationNameValue)
+| where Op contains "/namedvalues/listvalue/action"
+    or Op contains "/subscriptions/listsecrets/action"
+    or Op contains "/tenant/listsecrets/action"
+    or Op contains "/identityproviders/listsecrets/action"
+    or Op contains "/policies/write"
+    or Op contains "/namedvalues/write"
+    or Op contains "/users/write"
+| summarize Count = count(), FirstSeen = min(TimeGenerated),
+    Ops = make_set(Op, 20), IPs = make_set(CallerIpAddress, 20)
+    by Caller, _ResourceId
+| order by FirstSeen asc
+// Empty is not "safe": the legacy endpoint left no customer-visible logs

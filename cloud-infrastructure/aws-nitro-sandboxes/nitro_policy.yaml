@@ -1,0 +1,17 @@
+# Require a Nitro Sandbox for every pod in the namespaces you bind this to
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata: { name: require-nitro-sandbox }
+spec:
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+    - apiGroups: [""]
+      apiVersions: ["v1"]
+      operations: ["CREATE"]
+      resources: ["pods"]
+  validations:
+  - expression: >-
+      has(object.spec.runtimeClassName) && object.spec.runtimeClassName
+      in ['isolated-sandbox', 'confidential-sandbox']
+    message: "Pods in this namespace must run in a Nitro Sandbox"

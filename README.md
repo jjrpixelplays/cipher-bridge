@@ -1,0 +1,89 @@
+# Cipher Bridge: Code From the Videos
+
+**Bridging the Gap Between Code, Cloud, and Cyber.**
+
+This repository holds the code shown in **Cipher Bridge** YouTube videos: practical scripts, configs and policies across software development, cloud, cybersecurity, AI and systems. Every folder has its own README explaining what each file does, how to run it, and whether it was tested.
+
+## How to use this repo
+
+1. Find your video below and open its folder.
+2. Read the folder README: it says what was tested and what wasn't.
+3. Clone just what you need, for example:
+
+```bash
+git clone --depth 1 https://github.com/jjrpixelplays/cipher-bridge.git
+cd cipher-bridge/cybersecurity/wp-rocket-cve-2026-125812
+```
+
+## Videos and code
+
+### COLIBRI Lab series
+
+| Video | Code | YouTube |
+|---|---|---|
+| [Install COLIBRI and Run Your First Model](./series/colibri-lab/part-1-install) | `preflight.py`, `disk_speed.py`, `install.sh`, `first_run.sh` | _soon_ |
+| [Under the Hood: How COLIBRI Runs Giant Models](./series/colibri-lab/part-2-under-the-hood) | `cache_sim.py`, `tune.sh` | _soon_ |
+| [COLIBRI as Your Private, Secure AI API](./series/colibri-lab/part-3-private-api) | `serve.sh`, `client.py`, `colibri.service`, `Caddyfile` | _soon_ |
+| [Build With COLIBRI: An Offline AI Worker](./series/colibri-lab/part-4-build) | `worker.py`, `extract.py` | _soon_ |
+
+### Modern Attack Paths 2026 series
+
+| Video | Code | YouTube |
+|---|---|---|
+| [AI Agents Are Hacking Now: How Autonomous Attacks Work](./series/modern-attack-paths-2026/part-1-ai-attack-agents) | `probe_watch.py`, `honeypaths.py` | _soon_ |
+| [When Your IT Tools Get Hacked](./series/modern-attack-paths-2026/part-2-rmm-supply-chain) | `rmm_inventory.ps1`, `sigma.yml` | _soon_ |
+| [Malware in Your Repo: Lock Down GitHub After wfx-loot](./series/modern-attack-paths-2026/part-3-github-repo-malware) | `ci.yml`, `ci_audit.py` | _soon_ |
+| [One Script, 178 Websites: The Optimizely Attack](./series/modern-attack-paths-2026/part-4-optimizely-script-attack) | `csp.py`, `script_watch.py` | _soon_ |
+
+### AI & Machine Learning
+
+| Video | Code | YouTube |
+|---|---|---|
+| [Guardrails for AI Agents: Rules Your Agent Can't Break](./ai-machine-learning/ai-agent-guardrails) | `policy.yaml`, `guard.py`, `guarded.py`, `test_policy.py`, `demo.py` | _soon_ |
+| [AI Writes Exploits in 3 Days: Your Patch Window Is Gone](./ai-machine-learning/ai-exploits-patch-window) | `kev_match.py`, `epss_rank.py`, `shield_policy.yaml` | _soon_ |
+| [Your AI Prompts Were Copied: The Inference Breach](./ai-machine-learning/ai-inference-prompt-theft) | `canary.py`, `scrub.py`, `router.txt` | _soon_ |
+| [LLMjacking: How Stolen AI Keys Become Admin Access](./ai-machine-learning/llmjacking-litellm) | `litellm_audit.py`, `spend_spike.py` | _soon_ |
+| [AI Agents That Pay: How Tokenised Payments Work](./ai-machine-learning/ai-agents-that-pay) | `spend_guard.py` | _soon_ |
+
+### Cloud & Infrastructure
+
+| Video | Code | YouTube |
+|---|---|---|
+| [Azure APIM Breach: Rotate Every Secret](./cloud-infrastructure/azure-apim-secrets-breach) | `apim_audit.py`, `tenant_access.sh`, `apim_hunt.kql`, `kv_named_value.bicep` | _soon_ |
+| [AWS Nitro Sandboxes: Real VM Isolation for Kubernetes Pods](./cloud-infrastructure/aws-nitro-sandboxes) | `nitro_pod.yaml`, `nitro_policy.yaml` | _soon_ |
+
+### Cybersecurity & Networking
+
+| Video | Code | YouTube |
+|---|---|---|
+| [WP Rocket CVE-2026-125812: Exploited 6 Days After the Patch](./cybersecurity/wp-rocket-cve-2026-125812) | `wp_check.sh`, `find_planted.py`, `log_hunt.py`, `block_php.conf` | _soon_ |
+| [When the Support Tool Hacks the Technician](./cybersecurity/screenconnect-cve-2026-84869) | `sc_hunt.py`, `sc_endpoint.ps1`, `sc_sigma.yml` | _soon_ |
+| [Your Image Upload Is a Shell: Ghostscript Upload2Shell](./cybersecurity/ghostscript-upload2shell) | `gs_scan.sh`, `policy.xml`, `safe_thumb.py`, `sandbox.txt` | _soon_ |
+| [vCenter Zero-Day: How Attackers Owned the Virtualisation Layer](./cybersecurity/vcenter-cve-2026-123890) | `armory_hunt.sh`, `vcsa_audit.py` | _soon_ |
+| [Java4Shell: The OpenJDK Base64 Flaw Explained](./cybersecurity/java4shell-cve-2026-114938) | `java4shell_check.sh`, `java4shell_k8s.yaml` | _soon_ |
+| [Malicious npm Releases From Trusted Pipelines](./cybersecurity/malicious-npm-trusted-pipelines) | `wpp_check.py`, `release_age.txt`, `release.yml` | _soon_ |
+| [Patch This Week: Puppet, Apache Roller, SAP and More](./cybersecurity/patch-this-week-2026-11-22) | `puppet_check.sh`, `roller_fix.txt` | _soon_ |
+| [Patch This Week: Chrome, Outlook and Firewall Zero-Days](./cybersecurity/patch-this-week-2026-11-16) | `patch_check.py`, `ntlm.ps1` | _soon_ |
+
+### Software & Development
+
+| Video | Code | YouTube |
+|---|---|---|
+| [Path Traversal Still Owns AI Servers: MONAI Label](./software-development/monai-label-path-traversal) | `traversal_demo.py`, `safe_upload.py`, `monai_check.sh`, `log_hunt.py` | _soon_ |
+| [Deserialization Bugs: Why Puppet and Roller Fell](./software-development/deserialization-bugs) | `SafeRead.java`, `safer_parsers.java`, `find_deser.sh` | _soon_ |
+| [.NET 8 Is Out of Support: Upgrading to .NET 11](./software-development/dotnet-8-to-11-upgrade) | `union.cs`, `dotnet_eol_scan.py`, `dotnet_upgrade.txt` | _soon_ |
+
+## Safety and disclaimer
+
+- The security code here is **defensive**: checks, hunts, detections and hardening for systems you own or are authorised to test.
+- Code is provided for learning, as is, without warranty. Test it on non-production systems first, and read it before you run it.
+- Facts in the videos and READMEs were accurate on the date shown in each folder. Vulnerabilities and products change, so always check the vendor's latest advisory.
+- Nothing here is legal, financial or compliance advice.
+
+## Contributing
+
+Found a bug or have an improvement? Open an issue or a pull request, and mention which video it's for.
+
+## Licence
+
+[MIT](./LICENSE) © 2026 Cipher Bridge

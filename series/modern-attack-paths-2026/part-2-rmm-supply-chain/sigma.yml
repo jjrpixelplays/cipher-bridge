@@ -1,0 +1,17 @@
+title: New Remote Access Tool Service Installed
+description: A remote-access tool registered a new Windows service
+logsource:
+  product: windows
+  service: system
+detection:
+  selection:
+    Provider_Name: 'Service Control Manager'
+    EventID: 7045
+    ServiceName|contains:
+      - 'ScreenConnect'
+      - 'AnyDesk'
+      - 'TeamViewer'
+  condition: selection
+falsepositives:
+  - Your approved RMM rollout (exclude its exact service name)
+level: high

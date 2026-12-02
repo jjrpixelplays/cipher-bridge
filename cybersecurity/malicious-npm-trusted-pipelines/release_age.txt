@@ -1,0 +1,15 @@
+# pnpm-workspace.yaml - don't install versions younger than 24 hours
+minimumReleaseAge: 1440            # minutes
+minimumReleaseAgeExclude:
+  - '@your-org/*'                  # your own packages can skip the wait
+
+// package.json - pin known-good versions, including transitive ones
+{
+  "dependencies": { "@wppconnect/server": "2.10.81" },
+  "overrides":    { "@wppconnect-team/wppconnect": "2.4.0" }
+}
+
+# CI: install exactly what the lockfile says, nothing newer
+npm ci
+# npm and Yarn have similar age gates (min-release-age,
+# npmMinimalAgeGate): check your package manager's version.

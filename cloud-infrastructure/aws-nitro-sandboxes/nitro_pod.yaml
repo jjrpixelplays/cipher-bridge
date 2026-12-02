@@ -1,0 +1,17 @@
+# agent-runner.yaml - run untrusted AI-generated code in its own microVM
+apiVersion: v1
+kind: Pod
+metadata:
+  name: agent-runner
+  annotations:
+    sandbox.amazonaws.com/network-isolated: "true"   # loopback only
+spec:
+  runtimeClassName: isolated-sandbox    # needs Kubernetes 1.36+
+  restartPolicy: Never
+  containers:
+  - name: runner
+    image: registry.example.com/runner@sha256:<digest>   # pin by digest
+    resources: { limits: { cpu: "1", memory: 1Gi } }
+    securityContext:
+      { runAsNonRoot: true, allowPrivilegeEscalation: false }
+# No network: no DNS, IMDS or Pod Identity, and HTTP/TCP probes fail.

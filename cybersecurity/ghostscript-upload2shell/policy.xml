@@ -1,0 +1,13 @@
+<!-- /etc/ImageMagick-6/policy.xml  (same rules for ImageMagick 7) -->
+<policymap>
+  <!-- Never hand untrusted files to Ghostscript -->
+  <policy domain="delegate" rights="none" pattern="gs" />
+  <!-- PostScript-family coders: these are what launch Ghostscript -->
+  <policy domain="coder" rights="none" pattern="{PS,PS2,PS3,EPS}" />
+  <policy domain="coder" rights="none" pattern="{EPI,EPSF,EPSI,XPS}" />
+  <!-- Block PDF too, unless your app genuinely renders PDFs -->
+  <policy domain="coder" rights="none" pattern="PDF" />
+  <!-- Safety limits for everything else -->
+  <policy domain="resource" name="memory" value="256MiB" />
+  <policy domain="resource" name="time" value="30" />
+</policymap>

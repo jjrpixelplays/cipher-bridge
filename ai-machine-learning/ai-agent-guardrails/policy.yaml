@@ -1,0 +1,13 @@
+# policy.yaml - deny by default: only tools listed here can ever run
+tools:
+  search_docs: {}                          # always allowed
+  read_customer:
+    taints: [confidential]                 # marks the whole session
+  send_email:
+    forbid_after: [confidential]           # no email once PII was read
+    to_domains: [example.com]              # and only to our domain
+  http_get:
+    forbid_after: [confidential]           # no internet after PII
+  refund:
+    max_amount: "500.00"                   # hard cap, exact decimals
+    approval_over: "100.00"                # a human says yes first

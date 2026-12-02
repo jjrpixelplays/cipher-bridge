@@ -1,0 +1,15 @@
+// OpenRouter request: pin providers, no silent fallback, ZDR only
+{
+  "model": "your-org/approved-model",
+  "messages": [{ "role": "user", "content": "<scrubbed prompt>" }],
+  "provider": {
+    "only": ["provider-you-vetted"],  // named providers only
+    "allow_fallbacks": false,         // never reroute silently
+    "data_collection": "deny",        // no providers that store data
+    "zdr": true                       // ZDR endpoints only
+  }
+}
+// Also set ZDR + allowed providers at account level, so one forgotten
+// request can't bypass it. ZDR is a contract claim, not a technical
+// control: canaries are how you verify it. (Check OpenRouter's docs:
+// field names change.) Comments here are for the video, not valid JSON.

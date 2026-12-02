@@ -1,0 +1,18 @@
+# /etc/systemd/system/colibri.service - the API as a locked-down service
+[Unit]
+Description=COLIBRI local AI API
+After=network-online.target
+[Service]
+User=colibri
+# COLI_MODEL and COLI_API_KEY live here (chmod 600, owned by root)
+EnvironmentFile=/etc/colibri/env
+WorkingDirectory=/opt/colibri/c
+ExecStart=/usr/bin/python3 coli serve --host 127.0.0.1 --port 8000
+Restart=on-failure
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/opt/colibri /srv/colibri-models
+[Install]
+WantedBy=multi-user.target
