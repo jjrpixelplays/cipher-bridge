@@ -2,7 +2,7 @@
 
 > How WPPConnect shipped a secret stealer with valid provenance, and the controls that stop it
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Cybersecurity & Networking  
 **Status note:** Status as of 22 November 2026. Based on StepSecurity, SafeDep and OSV reports; the maintainers had not confirmed containment as of 17 November.

@@ -2,7 +2,7 @@
 
 > How a ../ in an upload API gave AI attack agents a root shell, and how to write file handling that can't be walked out of
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Software & Development  
 **Status note:** Status as of 25 November 2026. Based on the MONAI Label advisory (GHSA-qc22-rmgc-vg94) and PR #1915 as summarised by ZeroPath and Rescana, Amazon's findings (20 Nov) and CISA KEV (added 23 Nov). The latest GitHub release is still 0.8.5; some reports mention 0.8.6, which I couldn't confirm.

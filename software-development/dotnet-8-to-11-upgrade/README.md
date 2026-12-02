@@ -2,7 +2,7 @@
 
 > What end of support means, .NET 10 vs 11, what's new in C# 15, and a step-by-step upgrade
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Software & Development  
 **Status note:** Status as of 21 November 2026. Check Microsoft's .NET support policy and breaking-changes list before upgrading.

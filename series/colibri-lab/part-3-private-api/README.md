@@ -2,7 +2,8 @@
 
 > Run coli serve the safe way: API keys, a tested Python client, a locked-down systemd service, an HTTPS front door, and the mistakes to avoid
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)  
+🟢 **New to COLIBRI? Start here:** [COLIBRI Explained: Run a 744B AI Model on a 25 GB Laptop](https://www.youtube.com/watch?v=eLDW-PyDklQ)
 
 **Pillar:** COLIBRI Lab series  
 **Status note:** Based on COLIBRI v2.2.0's API docs (docs/api.md, checked 29 Nov 2026). The Python client and curl checks were tested against a mock of the documented API; the systemd unit passed systemd-analyze verify; the Caddyfile wasn't run.

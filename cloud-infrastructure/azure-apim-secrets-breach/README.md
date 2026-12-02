@@ -2,7 +2,7 @@
 
 > How a flaw in API Management Classic exposed stored secrets, why Microsoft's fix isn't enough, and how to audit, rotate and hunt
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Cloud & Infrastructure  
 **Status note:** Status as of 24 November 2026. Based on Microsoft's advisory (tracking ID MZK9-GH0) as reported by BleepingComputer and The Register, Norway's NSM guidance, and Anders Kristiansen's hunting guide. No CVE assigned; Microsoft hasn't published a full root cause.

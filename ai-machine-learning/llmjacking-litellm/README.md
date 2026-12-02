@@ -2,7 +2,7 @@
 
 > AI gateways under attack: the LiteLLM CVE-2026-40217 escape, how keys get stolen, and how to defend
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** AI & Machine Learning  
 **Status note:** Status as of 21 November 2026. Based on the Cloud Security Alliance research note, GitHub advisory and Google Threat Intelligence reporting.

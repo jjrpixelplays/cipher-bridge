@@ -2,7 +2,8 @@
 
 > One-step setup on Linux, Windows, WSL and macOS, picking the right first model, and a tested check of your hardware
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)  
+🟢 **New to COLIBRI? Start here:** [COLIBRI Explained: Run a 744B AI Model on a 25 GB Laptop](https://www.youtube.com/watch?v=eLDW-PyDklQ)
 
 **Pillar:** COLIBRI Lab series  
 **Status note:** Based on COLIBRI v2.2.0's README and quick-start guide (checked 29 Nov 2026). COLIBRI commands are from the official docs and weren't run here; the Python pre-flight scripts were tested on Linux.

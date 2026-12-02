@@ -2,7 +2,7 @@
 
 > How two million canary prompts exposed prompt theft at AI providers, and how to protect what you send
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** AI & Machine Learning  
 **Status note:** Status as of 24 November 2026. Based on Dragos's research (19 Nov), OpenRouter's post and notices from Phala, Together AI and Novita (10–22 Nov), as summarised by Rescana and Notebookcheck. Dragos didn't name providers; the provider notices are matched by date and detail, not by Dragos.

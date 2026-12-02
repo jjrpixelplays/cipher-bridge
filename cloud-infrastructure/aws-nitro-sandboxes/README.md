@@ -2,7 +2,7 @@
 
 > Every pod in its own microVM with one line of YAML: how it works, when to use it, and its limits
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Cloud & Infrastructure  
 **Status note:** Status as of 21 November 2026. Based on the AWS Containers blog, InfoQ and the EKS user guide; benchmark before production.

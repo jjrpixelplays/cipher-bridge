@@ -2,7 +2,7 @@
 
 > How a trusted vendor script turned malicious, and the CSP and monitoring that limit the damage
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Modern Attack Paths 2026 series  
 **Status note:** Status as of 20 November 2026. Optimizely's investigation with Mandiant is ongoing; figures may change.

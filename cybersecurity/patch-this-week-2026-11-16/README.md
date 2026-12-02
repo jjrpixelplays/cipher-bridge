@@ -2,7 +2,7 @@
 
 > Five actively exploited bugs, a record Patch Tuesday and 52 PostgreSQL fixes: what to patch first
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Cybersecurity & Networking  
 **Status note:** Status as of 16 November 2026. This story is moving: check vendor advisories and the CISA KEV catalogue before recording.

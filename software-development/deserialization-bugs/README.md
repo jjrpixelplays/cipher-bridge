@@ -2,7 +2,7 @@
 
 > What insecure deserialization is, how gadget chains turn data into code, and how to stop it in Java
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Software & Development  
 **Status note:** Status as of 22 November 2026. Code tested on JDK 21 where marked; Jackson and SnakeYAML examples follow their documentation.

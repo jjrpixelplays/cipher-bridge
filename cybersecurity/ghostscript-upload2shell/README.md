@@ -2,7 +2,7 @@
 
 > How a font bug in Ghostscript turns WordPress, webmail and print servers into remote shells, and how to lock down your upload pipeline
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Cybersecurity & Networking  
 **Status note:** Status as of 24 November 2026. Based on pwn.ai's research, the Cloud Security Alliance research note (23 Nov) and vendor trackers. No in-the-wild exploitation reported; CVSS differs by source (3.1: 7.8, Amazon; 4.0: 8.5, pwn.ai/VulnCheck).

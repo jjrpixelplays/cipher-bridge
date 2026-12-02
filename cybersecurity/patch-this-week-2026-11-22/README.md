@@ -2,7 +2,7 @@
 
 > Four newly exploited bugs, a cloud flaw with no CVE, and the fixes to apply first
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Cybersecurity & Networking  
 **Status note:** Status as of 22 November 2026. Check vendor advisories and the CISA KEV catalogue before recording.

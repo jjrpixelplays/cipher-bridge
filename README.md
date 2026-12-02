@@ -2,7 +2,7 @@
 
 **Bridging the Gap Between Code, Cloud, and Cyber.**
 
-This repository holds the code shown in **Cipher Bridge** YouTube videos: practical scripts, configs and policies across software development, cloud, cybersecurity, AI and systems. Every folder has its own README explaining what each file does, how to run it, and whether it was tested.
+This repository holds the code shown in [Cipher Bridge](https://www.youtube.com/@CipherBridge) YouTube videos: practical scripts, configs and policies across software development, cloud, cybersecurity, AI and systems. Every folder has its own README explaining what each file does, how to run it, and whether it was tested.
 
 ## How to use this repo
 
@@ -18,6 +18,8 @@ cd cipher-bridge/cybersecurity/wp-rocket-cve-2026-125812
 ## Videos and code
 
 ### COLIBRI Lab series
+
+🟢 Start with [COLIBRI Explained: Run a 744B AI Model on a 25 GB Laptop](https://www.youtube.com/watch?v=eLDW-PyDklQ), then follow Parts 1–4.
 
 | Video | Code | YouTube |
 |---|---|---|

@@ -2,7 +2,7 @@
 
 > Remote management supply-chain attacks: SCKit, Able2Shell, and how to harden ScreenConnect, N-central and friends
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Modern Attack Paths 2026 series  
 **Status note:** Status as of 16 November 2026. Figures from Huntress, N-able and ConnectWise are still being updated.

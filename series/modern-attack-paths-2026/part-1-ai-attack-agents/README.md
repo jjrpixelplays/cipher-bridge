@@ -2,7 +2,7 @@
 
 > How attack agents like ARTEX plan and run intrusions, and how to detect and stop them
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** Modern Attack Paths 2026 series  
 **Status note:** Status as of 16 November 2026. Based on Check Point Research, Google Threat Intelligence, Censys and Malbear Labs reporting.

@@ -2,7 +2,7 @@
 
 > And where they break: prompt injection, fake shops, runaway agents and unsettled disputes
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** AI & Machine Learning  
 **Status note:** Status as of 16 November 2026. General information, not legal or financial advice. Features and rules are changing quickly.

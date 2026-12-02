@@ -2,7 +2,7 @@
 
 > Why prompts aren't guardrails, how AWS Greenlight enforces rules outside the agent, and a tested open-source policy guard in Python
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)
 
 **Pillar:** AI & Machine Learning  
 **Status note:** Status as of 2 December 2026. Greenlight details come from AWS's launch coverage (The Register, GeekWire, Fortune, 1 Dec) and a DEV Community analysis of the preview docs; Greenlight is in preview and wasn't used here. The Python guard and its tests were run here.

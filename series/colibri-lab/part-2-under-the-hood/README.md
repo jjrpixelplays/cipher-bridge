@@ -2,7 +2,8 @@
 
 > Experts, cache tiers, prefetch and speculation, a tested cache simulator, real-world benchmarks, and how to tune your machine
 
-▶️ **Watch the video:** _link coming soon_ (Cipher Bridge on YouTube)
+▶️ **Watch the video:** _link coming soon_ · 📺 [Cipher Bridge on YouTube](https://www.youtube.com/@CipherBridge)  
+🟢 **New to COLIBRI? Start here:** [COLIBRI Explained: Run a 744B AI Model on a 25 GB Laptop](https://www.youtube.com/watch?v=eLDW-PyDklQ)
 
 **Pillar:** COLIBRI Lab series  
 **Status note:** Figures from COLIBRI's docs and tuning guide (v2.2.0), andrew.ooo's review (checked 28 Nov 2026), noze.it and Better Stack. Sources differ slightly on expert counts. The simulator is a simplified model, tested here; tuning commands weren't run.
