@@ -41,6 +41,7 @@ cd cipher-bridge/cybersecurity/wp-rocket-cve-2026-125812
 
 | Video | Code | YouTube |
 |---|---|---|
+| [When Your Tools Attack Your AI Agent](./ai-machine-learning/tools-attacking-ai-agents) | `mcp_inventory.py`, `redflags.py`, `sandbox_first_run.sh`, `output_guard.py` | _soon_ |
 | [Guardrails for AI Agents: Rules Your Agent Can't Break](./ai-machine-learning/ai-agent-guardrails) | `policy.yaml`, `guard.py`, `guarded.py`, `test_policy.py`, `demo.py` | _soon_ |
 | [AI Writes Exploits in 3 Days: Your Patch Window Is Gone](./ai-machine-learning/ai-exploits-patch-window) | `kev_match.py`, `epss_rank.py`, `shield_policy.yaml` | _soon_ |
 | [Your AI Prompts Were Copied: The Inference Breach](./ai-machine-learning/ai-inference-prompt-theft) | `canary.py`, `scrub.py`, `router.txt` | _soon_ |
@@ -51,6 +52,7 @@ cd cipher-bridge/cybersecurity/wp-rocket-cve-2026-125812
 
 | Video | Code | YouTube |
 |---|---|---|
+| [TeamCity CVE-2026-136858: CI Server Hacked in a Day](./cloud-infrastructure/teamcity-cve-2026-136858) | `tc_check.py`, `tc_log_hunt.py`, `tc_proxy.conf` | _soon_ |
 | [Azure APIM Breach: Rotate Every Secret](./cloud-infrastructure/azure-apim-secrets-breach) | `apim_audit.py`, `tenant_access.sh`, `apim_hunt.kql`, `kv_named_value.bicep` | _soon_ |
 | [AWS Nitro Sandboxes: Real VM Isolation for Kubernetes Pods](./cloud-infrastructure/aws-nitro-sandboxes) | `nitro_pod.yaml`, `nitro_policy.yaml` | _soon_ |
 
