@@ -1,0 +1,30 @@
+=== e1_move.rs ===
+error[E0382]: borrow of moved value: `name`
+ --> e1_move.rs:5:16
+3 |     let name = String::from("Cipher Bridge");
+4 |     let owner = name; // ownership moves to `owner`
+5 |     println!("{name}"); // `name` no longer owns anything
+4 |     let owner = name.clone(); // ownership moves to `owner`
+
+=== e2_borrow.rs ===
+error[E0502]: cannot borrow `scores` as mutable because it is also borrowed as immutable
+ --> e2_borrow.rs:5:5
+4 |     let first = &scores[0]; // shared borrow into the vector
+5 |     scores.push(40); // push may move the buffer: `first` would dangle
+6 |     println!("{first}");
+
+=== e3_iter.rs ===
+error[E0502]: cannot borrow `users` as mutable because it is also borrowed as immutable
+ --> e3_iter.rs:7:13
+5 |     for u in &users {
+6 |         if *u == "eve" {
+7 |             users.push("mallory");
+
+=== e4_dangling.rs ===
+error[E0597]: `inner` does not live long enough
+  --> e4_dangling.rs:11:34
+10 |         let inner = String::from("short");
+11 |         result = longest(&outer, &inner);
+12 |     } // `inner` is freed here...
+13 |     println!("{result}"); // ...but `result` might still point at it
+

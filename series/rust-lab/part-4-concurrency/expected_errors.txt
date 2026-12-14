@@ -1,0 +1,16 @@
+=== c1_rc.rs ===
+error[E0277]: `Rc<String>` cannot be sent between threads safely
+ --> c1_rc.rs:9:27
+9 |     let h = thread::spawn(move || println!("{c}"));
+ --> c1_rc.rs:9:27
+9 |     let h = thread::spawn(move || println!("{c}"));
+ --> /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/thread/functions.rs:125:0
+
+=== c2_race.rs ===
+error[E0499]: cannot borrow `hits` as mutable more than once at a time
+ --> c2_race.rs:9:17
+7 |     thread::scope(|s| {
+8 |         s.spawn(|| hits += 1);
+9 |         s.spawn(|| hits += 1);
+ --> /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/thread/scoped.rs:203:34
+

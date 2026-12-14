@@ -1,0 +1,21 @@
+# CI for unsafe-lab. Copy to .github/workflows/rust.yml in your project.
+name: rust
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4  # pin to a commit SHA in real projects
+      - run: rustup update stable && rustup default stable
+      - run: cargo fmt --check
+      - run: cargo clippy --lib --tests -- -D warnings
+      - run: cargo test
+      - run: cargo install cargo-audit --locked && cargo audit
+  miri:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install nightly --component miri
+      - run: cargo +nightly miri test

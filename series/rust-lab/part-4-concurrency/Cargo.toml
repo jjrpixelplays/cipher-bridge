@@ -1,0 +1,14 @@
+[package]
+name = "dupfind"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Parallel duplicate-file finder: Cipher Bridge Rust Lab, Part 4"
+license = "MIT"
+default-run = "dupfind"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1

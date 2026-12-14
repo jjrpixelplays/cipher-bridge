@@ -1,0 +1,17 @@
+[package]
+name = "unsafe-lab"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Unsafe Rust, caught and contained: Cipher Bridge Rust Lab, Part 6"
+license = "MIT"
+
+[dependencies]
+
+# Project-wide lints: every unsafe block needs a SAFETY comment,
+# and unsafe fns must still mark each unsafe operation.
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+undocumented_unsafe_blocks = "warn"

@@ -1,0 +1,18 @@
+# cargo-deny policy: run with `cargo deny check`
+# Install: cargo install cargo-deny --locked
+[advisories]
+version = 2
+yanked = "deny"          # yanked crates fail the build
+
+[licenses]
+version = 2
+allow = ["MIT", "Apache-2.0", "BSD-3-Clause", "Unicode-3.0"]
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"       # no `version = "*"` dependencies
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

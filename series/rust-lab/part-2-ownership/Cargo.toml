@@ -1,0 +1,9 @@
+[package]
+name = "ownership"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Ownership and borrowing, fixed: Cipher Bridge Rust Lab, Part 2"
+license = "MIT"
+
+[dependencies]

@@ -28,6 +28,19 @@ cd cipher-bridge/cybersecurity/wp-rocket-cve-2026-125812
 | [COLIBRI as Your Private, Secure AI API](./series/colibri-lab/part-3-private-api) | `serve.sh`, `client.py`, `colibri.service`, `Caddyfile` | [▶️ Watch](https://youtu.be/JlkRC0WFgFM) |
 | [Build With COLIBRI: An Offline AI Worker](./series/colibri-lab/part-4-build) | `worker.py`, `extract.py` | [▶️ Watch](https://youtu.be/M306Vlc5GAE) |
 
+### Rust Lab series
+
+Learn Rust by building six real tools, from your first program to secure cloud services ([series README](./series/rust-lab)).
+
+| Video | Code | YouTube |
+|---|---|---|
+| [Rust in 2026: Install It and Write Your First Program](./series/rust-lab/part-1-first-program) | `wcr` CLI, `install.sh` | _soon_ |
+| [Ownership and Borrowing for Java and Python Developers](./series/rust-lab/part-2-ownership) | `broken/*.rs`, `show_errors.sh` | _soon_ |
+| [Errors, Enums and Traits: Build a Log Hunter in Rust](./series/rust-lab/part-3-log-hunter) | `loghunt`, `bench/run_bench.sh` | _soon_ |
+| [Fearless Concurrency: A Parallel Duplicate Finder](./series/rust-lab/part-4-concurrency) | `dupfind`, `race_fixed.rs` | _soon_ |
+| [Rust in the Cloud: A Tiny API in Docker and Kubernetes](./series/rust-lab/part-5-cloud-api) | `notes-api`, `Dockerfile`, `deployment.yaml` | _soon_ |
+| [Secure Rust: Unsafe Code, UB and Your Supply Chain](./series/rust-lab/part-6-secure-rust) | `catch_ub.sh`, `deny.toml`, `ci/rust.yml` | _soon_ |
+
 ### Modern Attack Paths 2026 series
 
 | Video | Code | YouTube |

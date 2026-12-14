@@ -1,0 +1,16 @@
+== 1. Debug build: Rust's built-in UB checks stop the bad read
+unsafe precondition(s) violated: slice::get_unchecked requires that the index is within the slice
+Aborted
+== 2. Release build: checks are off, it silently reads garbage
+read 0
+== 3. Valgrind finds the use-after-free
+==2830== Invalid read of size 1
+==2830==    at 0x11CAF9: use_after_free::main (use_after_free.rs:11)
+==2830==  Address 0x4aabce0 is 0 bytes inside a block of size 16 free'd
+==2830==    by 0x11CBB1: use_after_free::dangling (use_after_free.rs:7)
+==2830==    by 0x11CAD8: use_after_free::main (use_after_free.rs:10)
+==2830==    by 0x11CB7B: use_after_free::dangling (use_after_free.rs:5)
+==2830==    by 0x11CAD8: use_after_free::main (use_after_free.rs:10)
+==2830== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+== 4. Miri (nightly) checks every unsafe operation
+Miri not installed: rustup toolchain install nightly --component miri
