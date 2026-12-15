@@ -1,0 +1,4 @@
+sum_sq_even_index: 78 lines, 36 SIMD-register instructions
+sum_sq_even_iter: 78 lines, 36 SIMD-register instructions
+sum_sq_even_lanes: 118 lines, 0 SIMD-register instructions
+Full listing: target/release/deps/perf_lab-c0209662c09ae60e.s

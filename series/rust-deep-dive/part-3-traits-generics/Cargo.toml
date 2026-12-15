@@ -1,0 +1,13 @@
+[package]
+name = "typestate"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Traits and generics like a library author: Cipher Bridge Rust Deep Dive, Part 3"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1

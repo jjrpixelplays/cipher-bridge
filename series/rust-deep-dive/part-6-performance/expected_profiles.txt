@@ -1,0 +1,16 @@
+== profile release: binary 482728 bytes
+indexed loop    31.60 ms
+iterator        33.55 ms
+8 lanes         32.21 ms
+== profile fast: binary 414160 bytes
+indexed loop    39.06 ms
+iterator        39.18 ms
+8 lanes         31.17 ms
+== profile small: binary 315248 bytes
+indexed loop    30.43 ms
+iterator        31.24 ms
+8 lanes         31.99 ms
+== fast + target-cpu=native (this machine only!)
+indexed loop    11.92 ms
+iterator        11.62 ms
+8 lanes         20.16 ms

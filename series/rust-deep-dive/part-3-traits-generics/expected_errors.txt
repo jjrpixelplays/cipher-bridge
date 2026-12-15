@@ -1,0 +1,6 @@
+=== e1_closed_send.rs ===
+error[E0599]: no method named `send` found for struct `Conn<Closed>` in the current scope
+  --> e1_closed_send.rs:16:7
+ 6 | struct Conn<S> {
+16 |     c.send("hello");
+

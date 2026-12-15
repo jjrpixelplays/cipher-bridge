@@ -41,6 +41,19 @@ Learn Rust by building six real tools, from your first program to secure cloud s
 | [Rust in the Cloud: A Tiny API in Docker and Kubernetes](./series/rust-lab/part-5-cloud-api) | `notes-api`, `Dockerfile`, `deployment.yaml` | _soon_ |
 | [Secure Rust: Unsafe Code, UB and Your Supply Chain](./series/rust-lab/part-6-secure-rust) | `catch_ub.sh`, `deny.toml`, `ci/rust.yml` | _soon_ |
 
+### Rust Deep Dive series
+
+For experienced engineers: memory layout, lifetimes, trait design, async internals, FFI and performance ([series README](./series/rust-deep-dive)).
+
+| Video | Code | YouTube |
+|---|---|---|
+| [The Mental Model Shift: Memory, Layout and Ownership Costs](./series/rust-deep-dive/part-1-mental-model) | layout explorer, `drops.rs` | _soon_ |
+| [Lifetimes Without Fear: Zero-Copy Parsing in Rust](./series/rust-deep-dive/part-2-lifetimes) | zero-copy parser, `bench.rs` | _soon_ |
+| [Traits and Generics Like a Library Author](./series/rust-deep-dive/part-3-traits-generics) | typestate, dispatch bench, GAT iterator | _soon_ |
+| [Async Rust Internals: Build an Executor From Scratch](./series/rust-deep-dive/part-4-async-internals) | std-only executor + timer | _soon_ |
+| [Unsafe Rust and FFI: Calling C, Called by C](./series/rust-deep-dive/part-5-unsafe-ffi) | `mathlib.c`, `build.rs`, `run_c.sh`, `catch_bugs.sh` | _soon_ |
+| [Rust Performance Engineering: Profiles, SIMD and Assembly](./series/rust-deep-dive/part-6-performance) | `profiles.sh`, `show_asm.sh` | _soon_ |
+
 ### Modern Attack Paths 2026 series
 
 | Video | Code | YouTube |

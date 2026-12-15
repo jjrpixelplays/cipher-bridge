@@ -1,0 +1,22 @@
+=== e1_return_local.rs ===
+error[E0515]: cannot return reference to local variable `s`
+ --> e1_return_local.rs:5:5
+5 |     &s
+
+=== e2_elided.rs ===
+error[E0597]: `h` does not live long enough
+  --> e2_elided.rs:18:16
+17 |         let h = Head { host: &input };
+18 |         host = h.host();
+19 |     }
+20 |     println!("{host}");
+
+=== e3_static.rs ===
+error[E0597]: `local` does not live long enough
+  --> e3_static.rs:11:18
+10 |     let local = String::from("temporary");
+11 |     spawn_logger(&local);
+12 | }
+  --> e3_static.rs:5:47
+ 5 | fn spawn_logger<T: std::fmt::Display + Send + 'static>(msg: T) {
+

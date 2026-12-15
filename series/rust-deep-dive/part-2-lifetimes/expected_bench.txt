@@ -1,0 +1,3 @@
+round 1: borrowed 284ms  owned 458ms
+round 2: borrowed 282ms  owned 458ms
+round 3: borrowed 244ms  owned 391ms

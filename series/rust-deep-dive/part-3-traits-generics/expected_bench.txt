@@ -1,0 +1,3 @@
+round 1: static 14.5ms  dyn 54.8ms
+round 2: static 14.9ms  dyn 56.6ms
+round 3: static 14.8ms  dyn 58.0ms

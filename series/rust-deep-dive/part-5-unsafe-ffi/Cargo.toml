@@ -1,0 +1,20 @@
+[package]
+name = "ffi_lab"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Unsafe Rust and FFI, both directions: Cipher Bridge Rust Deep Dive, Part 5"
+license = "MIT"
+build = "build.rs"
+
+[lib]
+# "lib" for Rust users, "staticlib" so C programs can link us in
+crate-type = ["lib", "staticlib"]
+
+[dependencies]
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+undocumented_unsafe_blocks = "warn"

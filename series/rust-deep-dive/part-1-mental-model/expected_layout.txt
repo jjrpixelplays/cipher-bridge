@@ -1,0 +1,28 @@
+-- primitives and pointers
+u8                       size  1  align 1
+u32                      size  4  align 4
+u64                      size  8  align 8
+char                     size  4  align 4
+&u64                     size  8  align 8
+Box<u64>                 size  8  align 8
+-- fat pointers: pointer + length or vtable
+&[u64]                   size 16  align 8
+&str                     size 16  align 8
+Box<[u64]>               size 16  align 8
+&dyn Shape               size 16  align 8
+Box<dyn Shape>           size 16  align 8
+-- owning containers (the header lives on the stack)
+String                   size 24  align 8
+Vec<u64>                 size 24  align 8
+Rc<u64>                  size  8  align 8
+Arc<u64>                 size  8  align 8
+-- niche optimisation: Option costs nothing here
+Option<&u64>             size  8  align 8
+Option<Box<u64>>         size  8  align 8
+Option<NonZeroU32>       size  4  align 4
+-- ...but not here: u32 has no spare bit pattern
+Option<u32>              size  8  align 4
+Option<u64>              size 16  align 8
+-- struct layout: Rust may reorder fields, C may not
+Mixed                    size  8  align 4
+MixedC                   size 12  align 4

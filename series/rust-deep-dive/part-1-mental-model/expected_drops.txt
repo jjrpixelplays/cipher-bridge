@@ -1,0 +1,11 @@
+inner scope ends
+drop c
+drop b
+take got moved
+drop moved
+-- Rc and Weak
+strong = 2
+still alive: true
+drop shared
+still alive: false
+drop a

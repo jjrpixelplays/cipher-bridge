@@ -1,0 +1,10 @@
+== leak.rs: into_raw() without from_raw()
+==2700== 13 bytes in 1 blocks are definitely lost in loss record 1 of 2
+==2700==    by 0x11CBBC: leak::main (leak.rs:6)
+==2700==    definitely lost: 13 bytes in 1 blocks
+==2700== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+== uninit.rs: assume_init() on memory nobody wrote
+==2703== Conditional jump or move depends on uninitialised value(s)
+==2703==    at 0x11CA02: uninit::main (uninit.rs:9)
+==2703== Use --track-origins=yes to see where uninitialised values come from
+==2703== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

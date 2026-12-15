@@ -1,0 +1,14 @@
+1. Cooperative scheduling:
+  A step 1
+  B step 1
+  A step 2
+  B step 2
+  A step 3
+  B step 3
+2. Async sleep: 3 x 200 ms, overlapped
+  took 201ms
+3. Blocking sleep inside async: 3 x 200 ms, serial
+  took 601ms
+4. A future is a state machine:
+  size_of_val(&fut) = 1026 bytes
+  result = 1024

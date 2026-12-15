@@ -1,0 +1,27 @@
+[package]
+name = "perf_lab"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94" # array_windows; check with: cargo +1.94 check
+description = "Performance engineering in Rust: Cipher Bridge Rust Deep Dive, Part 6"
+license = "MIT"
+
+[dependencies]
+
+# Default release profile: opt-level 3, 16 codegen units, thin-local LTO
+[profile.release]
+
+# Max speed: whole-program optimisation, one codegen unit
+[profile.fast]
+inherits = "release"
+lto = "fat"
+codegen-units = 1
+
+# Smallest binary: optimise for size, no unwinding, no symbols
+[profile.small]
+inherits = "release"
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,10 @@
+=== e1_rc_across_await.rs ===
+error: future cannot be sent between threads safely
+  --> e1_rc_across_await.rs:12:5
+12 | /     spawn(async {
+13 | |         let counter = Rc::new(5);
+14 | |         checkpoint().await; // `counter` is still alive here
+15 | |         println!("{counter}");
+16 | |     });
+  --> e1_rc_across_await.rs:14:22
+

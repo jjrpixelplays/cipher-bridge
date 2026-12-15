@@ -1,0 +1,6 @@
+rd_add(40, 2)      = 42
+rd_word_count(...) = 4
+rd_word_count(NULL)= -1
+rd_version()       = ffi_lab 0.1.0
+==2720== All heap blocks were freed -- no leaks are possible
+==2720== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
