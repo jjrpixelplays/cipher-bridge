@@ -30,7 +30,8 @@ If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser Remote
 ```powershell
 .\install.ps1                 # skip if Rust is already installed
 cargo test
-"hello rust`nfrom cipher bridge`n" | cargo run    # 2  5  30 (PowerShell 7)
+Set-Content demo.txt "hello rust`nfrom cipher bridge" -NoNewline
+cargo run -- demo.txt                       # 2  5  29
 cargo run -- Cargo.toml
 cargo clippy -- -D warnings
 ```
