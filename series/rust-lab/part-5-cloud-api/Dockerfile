@@ -12,5 +12,5 @@ FROM gcr.io/distroless/cc-debian13:nonroot
 COPY --from=build /app/target/release/notes-api /notes-api
 ENV PORT=8080
 EXPOSE 8080
-USER nonroot
+USER 65532:65532   # "nonroot" as a number: Kubernetes runAsNonRoot needs a numeric user
 ENTRYPOINT ["/notes-api"]
