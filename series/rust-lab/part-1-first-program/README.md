@@ -23,6 +23,22 @@ cargo run -- Cargo.toml       # same numbers as: wc Cargo.toml
 cargo clippy -- -D warnings
 ```
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+```powershell
+.\install.ps1                 # skip if Rust is already installed
+cargo test
+"hello rust`nfrom cipher bridge`n" | cargo run    # 2  5  30 (PowerShell 7)
+cargo run -- Cargo.toml
+cargo clippy -- -D warnings
+```
+
+If Git checked files out with Windows line endings (CRLF), the byte count for `Cargo.toml` will be higher than on Linux: one extra byte per line.
+
+⚠️ The Windows `.ps1` scripts haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ `cargo test` (3 passed), `cargo clippy -- -D warnings` and `cargo fmt --check` are clean, and the output matches `wc`.

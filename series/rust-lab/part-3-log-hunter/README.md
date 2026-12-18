@@ -26,6 +26,19 @@ sh bench/run_bench.sh       # Rust vs Python on 1M generated lines
 
 1,000,000 lines (101 MB) on a 2-core Linux VM: **Rust ~0.30 s, Python ~1.8–2.4 s** (three runs each), with identical output. That's roughly 6× faster. Your numbers will differ: run the script yourself.
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+```powershell
+cargo test
+py bench\gen_log.py 1000000 bench\access.log   # pass a path: don't use >
+cargo run --release -- bench\access.log
+.\bench\run_bench.ps1
+```
+
+⚠️ The Windows `.ps1` scripts haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ 3 tests pass, clippy and fmt are clean, and the Rust and Python outputs are identical (`diff`).

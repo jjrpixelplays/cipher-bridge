@@ -25,6 +25,21 @@ cargo run --release --bin race_fixed
 sh bench.sh ~/Downloads
 ```
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+```powershell
+cargo test
+.\make_demo.ps1                              # creates $HOME\dupdemo
+cargo run --release -- $HOME\dupdemo
+cargo run --release --bin race_fixed
+.\show_errors.ps1
+.\bench.ps1 $HOME\dupdemo
+```
+
+⚠️ The Windows `.ps1` scripts haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ 3 tests pass, and clippy and fmt are clean. All 120 test files' SHA-256 digests matched `sha256sum` exactly.

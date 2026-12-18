@@ -24,6 +24,18 @@ sh show_errors.sh      # watch the compiler reject the broken ones
 rustc --explain E0502  # full explanation of any error code
 ```
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+```powershell
+cargo run
+.\show_errors.ps1
+rustc --explain E0502
+```
+
+⚠️ The Windows `.ps1` scripts haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ `src/main.rs` runs and is clippy-clean. Every error in `expected_errors.txt` is real `rustc` 1.97 output (edition 2024). Newer compilers may word the messages slightly differently.

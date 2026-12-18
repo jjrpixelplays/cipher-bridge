@@ -34,6 +34,20 @@ Need a brand-new crate version for an urgent fix, despite the cooldown?
 CARGO_RESOLVER_INCOMPATIBLE_PUBLISH_AGE=allow cargo update -p some-crate
 ```
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+```powershell
+cargo test
+cargo clippy --examples
+.\catch_ub.ps1                  # Valgrind isn't available on Windows: uses Miri if installed
+```
+
+For the Valgrind step, run `catch_ub.sh` inside WSL.
+
+⚠️ The Windows `.ps1` scripts haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ 3 library tests pass (including the panic-safety test), and clippy is clean on the library.

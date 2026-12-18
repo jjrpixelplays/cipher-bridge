@@ -23,6 +23,8 @@ cd cipher-bridge/series/rust-lab/part-1-first-program
 cargo test && cargo run -- Cargo.toml
 ```
 
+On Windows, every script has a PowerShell twin (`.ps1`) next to the Linux one (`.sh`); see each part's README.
+
 You need Rust 1.85 or newer (`rustup update stable`). Part 6's Cargo cooldown setting needs 1.100+.
 
 _Checked 14 Dec 2026. Rust 1.100.1 is the current stable release; the code here was tested with Rust 1.97 on Linux and needs Rust 1.85+ (edition 2024)._

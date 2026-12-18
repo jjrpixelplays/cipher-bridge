@@ -46,14 +46,20 @@ async fn create(
     Ok(StatusCode::CREATED)
 }
 
-/// Finish in-flight requests when Docker or Kubernetes sends SIGTERM.
+/// Finish in-flight requests when Docker or Kubernetes sends SIGTERM
+/// (Linux/macOS), or on Ctrl+C anywhere, including Windows.
 async fn shutdown() {
-    use tokio::signal::unix::{SignalKind, signal};
-    let mut term =
-        signal(SignalKind::terminate()).expect("SIGTERM handler");
-    tokio::select! {
-        _ = tokio::signal::ctrl_c() => {},
-        _ = term.recv() => {},
+    #[cfg(unix)]
+    {
+        use tokio::signal::unix::{SignalKind, signal};
+        let mut term =
+            signal(SignalKind::terminate()).expect("SIGTERM handler");
+        tokio::select! {
+            _ = tokio::signal::ctrl_c() => {},
+            _ = term.recv() => {},
+        }
     }
+    #[cfg(not(unix))]
+    let _ = tokio::signal::ctrl_c().await;
     println!("shutting down");
 }

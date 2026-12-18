@@ -22,6 +22,20 @@ sh try_it.sh                      # Docker + curl
 kubectl apply -f k8s/deployment.yaml   # after pushing your image; edit the image name
 ```
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+```powershell
+cargo run                                   # http://localhost:8080/health
+curl.exe -s -X POST http://localhost:8080/notes -H 'content-type: application/json' --data '@note.json'
+.\try_it.ps1                                # Docker Desktop + curl.exe
+```
+
+On Windows, `shutdown()` listens for Ctrl+C; inside the Linux container it also handles SIGTERM.
+
+⚠️ The Windows `.ps1` scripts haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ `src/validate.rs`: 3 tests pass and it's clippy-clean (tested on its own with `rustc --test`).
