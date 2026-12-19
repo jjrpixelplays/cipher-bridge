@@ -23,6 +23,19 @@ cargo run --release --bin dispatch_bench
 sh show_errors.sh
 ```
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+```powershell
+cargo test
+cargo run
+cargo run --release --bin dispatch_bench
+.\show_errors.ps1
+```
+
+⚠️ The Windows `.ps1` scripts and the MSVC path in `build.rs` haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ 3 tests pass; clippy and fmt are clean; E0599 is real compiler output.

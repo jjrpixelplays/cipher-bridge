@@ -16,6 +16,10 @@ An advanced [Cipher Bridge](https://www.youtube.com/@CipherBridge) series for ex
 
 Every folder README says exactly what was tested and what wasn't. Benchmarks are from a 2-vCPU cloud VM, so run them on your own machine.
 
+## Windows
+
+Every `.sh` script has a PowerShell twin (`.ps1`) beside it; see each part's README. Part 5 needs Developer PowerShell for VS 2022 (for `cl.exe`).
+
 ## Requirements
 
 - Rust 1.85+ (edition 2024); Part 6 needs 1.94+ (`array_windows`).

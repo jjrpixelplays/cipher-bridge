@@ -20,6 +20,20 @@ cargo run --bin drops
 cargo test
 ```
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+```powershell
+cargo run --bin layout
+cargo run --bin drops
+cargo test
+```
+
+Sizes on 64-bit Windows match the Linux output in `expected_layout.txt`.
+
+⚠️ The Windows `.ps1` scripts and the MSVC path in `build.rs` haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ 3 tests pass; clippy and fmt are clean.

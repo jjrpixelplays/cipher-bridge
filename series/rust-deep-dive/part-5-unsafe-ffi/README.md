@@ -26,6 +26,22 @@ rustup toolchain install nightly --component miri
 cargo +nightly miri run --example uninit     # Miri reports UB too
 ```
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+Run everything from **Developer PowerShell for VS 2022** (Start menu), so `cl.exe` and `lib.exe` are on PATH. `build.rs` uses them on Windows instead of `cc` and `ar`.
+
+```powershell
+cargo test
+.\run_c.ps1          # C calls Rust (no Valgrind on Windows)
+.\catch_bugs.ps1     # plain runs, then Miri if nightly is installed
+```
+
+For the Valgrind leak checks, run `run_c.sh` and `catch_bugs.sh` inside WSL.
+
+⚠️ The Windows `.ps1` scripts and the MSVC path in `build.rs` haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ 4 tests pass (including the published FNV-1a test vector); clippy is clean on the library and tests.

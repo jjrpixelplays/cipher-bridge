@@ -28,6 +28,20 @@ sh profiles.sh
 - **Profiles:** release / fast / small all ran in ~30–39 ms (memory-bound loop, run-to-run noise larger than the differences). Binary size: 483 KB / 414 KB / **315 KB**.
 - **`target-cpu=native`:** ~12 ms, about **3× faster**. That binary may crash ("illegal instruction") on CPUs without the same features. Prefer `x86-64-v3` for a known fleet, or runtime feature detection.
 
+## Windows (PowerShell)
+
+If scripts are blocked, run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+```powershell
+cargo test
+.\show_asm.ps1
+.\profiles.ps1
+```
+
+Windows binary sizes differ from the Linux numbers (debug info goes into a separate `.pdb` file).
+
+⚠️ The Windows `.ps1` scripts and the MSVC path in `build.rs` haven't been run on Windows yet (the test machine was Linux). Tell us if anything differs.
+
 ## Tested?
 
 ✅ 2 tests pass; clippy and fmt are clean. Numbers are in `expected_asm.txt` and `expected_profiles.txt`.
