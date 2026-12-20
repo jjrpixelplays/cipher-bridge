@@ -17,7 +17,11 @@ spec:
         seccompProfile: { type: RuntimeDefault }
       containers:
         - name: notes-api
-          image: ghcr.io/YOUR-ORG/notes-api:0.1.0  # pin a tag or digest
+          # The image you built locally with: docker build -t notes-api:0.1.0 .
+          # For a real cluster, push it to a registry and use that name,
+          # e.g. ghcr.io/YOUR-ORG/notes-api:0.1.0 (pin a tag or digest).
+          image: notes-api:0.1.0
+          imagePullPolicy: IfNotPresent  # use the local image, don't download
           ports: [{ containerPort: 8080 }]
           securityContext:
             allowPrivilegeEscalation: false
