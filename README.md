@@ -86,6 +86,8 @@ For experienced engineers: memory layout, lifetimes, trait design, async interna
 
 | Video | Code | YouTube |
 |---|---|---|
+| [NemesIIS: One Request, 3,700 Hacked IIS Servers](./cybersecurity/nemesiis-cve-2026-142748) | `Test-NemesIISExposure.ps1`, `Hunt-NemesIIS.ps1`, `New-MachineKey.ps1`, `interim-web.config.xml` | _soon_ |
+| [Redis Breach: Stolen Tokens and the Signing Key](./cybersecurity/redis-ci-secrets-2026-12) | `audit_actions.py`, `hunt_github_org.sh`, `protect_environment.sh`, `hardened-release.yml` | _soon_ |
 | [P-256 Under Pressure: Get Your TLS Ready for March 2027](./cybersecurity/p256-tls-readiness-march-2027) | `chain_check.py`, `pem_audit.py`, `certbot_p384.sh`, `nginx_pq.conf` | _soon_ |
 | [WP Rocket CVE-2026-125812: Exploited 6 Days After the Patch](./cybersecurity/wp-rocket-cve-2026-125812) | `wp_check.sh`, `find_planted.py`, `log_hunt.py`, `block_php.conf` | _soon_ |
 | [When the Support Tool Hacks the Technician](./cybersecurity/screenconnect-cve-2026-84869) | `sc_hunt.py`, `sc_endpoint.ps1`, `sc_sigma.yml` | _soon_ |

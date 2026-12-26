@@ -1,0 +1,55 @@
+# A release workflow built so a stolen developer token can't reach the
+# signing key. Copy to .github/workflows/release.yml and adapt.
+#
+# - Only tag pushes run it, and the publish job waits for a reviewer
+#   (the "release" environment: see protect_environment.sh).
+# - The GITHUB_TOKEN gets nothing by default; each job asks for the minimum.
+# - No cloud keys are stored: OIDC gets short-lived AWS credentials.
+# - The signing key never leaves AWS KMS, so there is nothing to dump.
+# - Pin every action to a full commit SHA in real projects (see the README).
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: make dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: release          # required reviewers + tag-only rule
+    permissions:
+      contents: read
+      id-token: write             # lets the job request an OIDC token
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::123456789012:role/release-signer
+          aws-region: eu-west-1
+      # Sign the checksum file with an asymmetric KMS key: the private key stays in KMS
+      - run: |
+          sha256sum dist/* > SHA256SUMS
+          aws kms sign --key-id alias/release-signing \
+            --message fileb://SHA256SUMS --message-type RAW \
+            --signing-algorithm RSASSA_PKCS1_V1_5_SHA_256 \
+            --query Signature --output text | base64 -d > SHA256SUMS.sig
