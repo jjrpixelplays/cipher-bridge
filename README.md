@@ -86,6 +86,7 @@ For experienced engineers: memory layout, lifetimes, trait design, async interna
 
 | Video | Code | YouTube |
 |---|---|---|
+| [8 Exploited Flaws: vCenter, PaperCut and Trellix HX](./cybersecurity/kev-check-2026-12) | `kev_check.py` | [▶️ Watch](https://youtu.be/x7PlnqsBe7U) |
 | [NemesIIS: One Request, 3,700 Hacked IIS Servers](./cybersecurity/nemesiis-cve-2026-142748) | `Test-NemesIISExposure.ps1`, `Hunt-NemesIIS.ps1`, `New-MachineKey.ps1`, `interim-web.config.xml` | _soon_ |
 | [Redis Breach: Stolen Tokens and the Signing Key](./cybersecurity/redis-ci-secrets-2026-12) | `audit_actions.py`, `hunt_github_org.sh`, `protect_environment.sh`, `hardened-release.yml` | _soon_ |
 | [P-256 Under Pressure: Get Your TLS Ready for March 2027](./cybersecurity/p256-tls-readiness-march-2027) | `chain_check.py`, `pem_audit.py`, `certbot_p384.sh`, `nginx_pq.conf` | _soon_ |
