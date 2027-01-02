@@ -7,7 +7,7 @@
 **Pillar:** AI & Machine Learning, Cybersecurity & Networking (bridging to Code & Cloud)  
 **Status note:** Status as of 2 January 2027. Bad releases: `adalflow` 1.1.5 to 1.1.13. Clean: 1.1.4.
 
-This folder contains no malware. The files in `test-folder` are empty text files that only have the same names as the real ones.
+This folder contains no malware. The files in `test-folder` are harmless text files that only have the same names as the real ones.
 
 ## Files
 
@@ -16,7 +16,7 @@ This folder contains no malware. The files in `test-folder` are empty text files
 | [`check.sh`](./check.sh) | Check Without Starting Python, and the VS Code demo | Linux, with sh and bash: found 1.1.9, 1.1.10 and 1.1.13 and both startup files, and left 1.1.1, 1.1.4 and 1.1.14 alone |
 | [`check.ps1`](./check.ps1) | mentioned for Windows | PowerShell 7.5 on Linux with the same test files; _not tested_ on Windows yet |
 | [`hello.pth`](./hello.pth), [`hello.py`](./hello.py) | the VS Code demo | harmless, they only print a sentence |
-| [`pip.conf`](./pip.conf) | Two Settings for Next Time | pip 26.2: with it, pip chose older releases of `openai` and `boto3` instead of the ones from 1 day ago |
+| [`pip.conf`](./pip.conf) | Two Settings for Next Time | pip 26.3.1 on 2 January 2027: with it, pip chose `openai` 3.76.1 and `boto3` 1.45.8 from 23 December, not the newest ones from 30 December |
 | [`requirements.txt`](./requirements.txt) | Two Settings for Next Time | pip accepted the clean 1.1.4 file and refused it with a changed hash |
 
 ## Check a computer
