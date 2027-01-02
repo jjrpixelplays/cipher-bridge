@@ -86,6 +86,8 @@ For experienced engineers: memory layout, lifetimes, trait design, async interna
 
 | Video | Code | YouTube |
 |---|---|---|
+| [Valid but Fraudulent: The Blind Spot in Global Payment Standards](./cybersecurity/payment-standards-blind-spot) | `check.py`, `payment.xml`, `approved.json` | [▶️ Watch](https://youtu.be/Uffvc5RHB0c) |
+| [Don't Run pip to Check: The AdalFlow PyPI Attack](./cybersecurity/adalflow-pypi-2026-12) | `check.sh`, `check.ps1`, `pip.conf` | [▶️ Watch](https://youtu.be/WC-nVBdT3Cg) |
 | [ConfusedTCP: The 14-Year-Old Linux Bug](./cybersecurity/confusedtcp-cve-2026-157840) | `check.py`, `confusedtcp.nft` | [▶️ Watch](https://youtu.be/a4jkKJfkFKc) |
 | [8 Exploited Flaws: vCenter, PaperCut and Trellix HX](./cybersecurity/kev-check-2026-12) | `kev_check.py` | [▶️ Watch](https://youtu.be/x7PlnqsBe7U) |
 | [NemesIIS: One Request, 3,700 Hacked IIS Servers](./cybersecurity/nemesiis-cve-2026-142748) | `Test-NemesIISExposure.ps1`, `Hunt-NemesIIS.ps1`, `New-MachineKey.ps1`, `interim-web.config.xml` | _soon_ |
